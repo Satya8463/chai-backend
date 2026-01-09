@@ -1,0 +1,17 @@
+{
+  "name": "chai-backend",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "javascript",
+    "backend",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "Satyam Prajapati",
+  "type": "commonjs",
+  "main": "S backend at chai aur code channel - youtube",
+  "scripts": {
+    "test": "index.js"
+  }
+}
