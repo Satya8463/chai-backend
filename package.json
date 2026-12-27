@@ -1,17 +1,26 @@
 {
   "name": "chai-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "A backend practice from chai aur code channel.",
   "keywords": [
     "javascript",
     "backend",
-    "chai"
+    "chai",
+    "code"
   ],
+  "homepage": "https://github.com/Satya8463/chai-backend#readme",
+  "bugs": {
+    "url": "https://github.com/Satya8463/chai-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Satya8463/chai-backend.git"
+  },
   "license": "ISC",
   "author": "Satyam Prajapati",
   "type": "commonjs",
-  "main": "S backend at chai aur code channel - youtube",
+  "main": "index.js",
   "scripts": {
-    "test": "index.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   }
 }

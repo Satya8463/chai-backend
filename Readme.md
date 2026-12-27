@@ -1,3 +1,3 @@
-#chai aur backend series
+#Practcing javascript backend from chai aur backend.
 
-This is practice series from chai & backend
+This videos are serios on chai aur backend.
